@@ -1,0 +1,45 @@
+name: Publish Microwell Flow V1.0.0 for Windows
+
+on:
+  push:
+    branches: [distribution/v1.0.0]
+    paths: ['distribution/v1.0.0/*', '.github/workflows/publish-v1.0.0.yml']
+
+permissions:
+  contents: write
+
+concurrency: publish-microwell-v1.0.0
+
+jobs:
+  publish:
+    if: github.repository_id == '1507178855' && github.actor == 'JimHaoCh'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the packaged files
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify and extract the three Windows assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir artifacts
+          cd artifacts
+          package=Microwell_Flow_v1.0.0_Windows.zip
+          cat ../distribution/v1.0.0/part-[0-9][0-9] > "$package"
+          echo "303c9fb75f9f993c465e015a162e54e3b8fb13daf5708b189108c4f3996e943e  $package" | sha256sum --check
+          unzip -q "$package" Microwell_Flow_v1.0.0.exe Microwell_Check_v1.0.0.exe
+          cp ../SHA256SUMS.txt .
+          sha256sum --check SHA256SUMS.txt
+      - name: Release the verified files at the exact source commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release create v1.0.0 \
+            --repo JimHaoCh/microwells --target 65f92cf50c24ba571cd692e289a31a6f24425f42 \
+            --title "Microwell Flow V1.0.0" --notes-file distribution/v1.0.0/NOTES.md \
+            artifacts/Microwell_Flow_v1.0.0_Windows.zip \
+            artifacts/Microwell_Flow_v1.0.0.exe artifacts/Microwell_Check_v1.0.0.exe artifacts/SHA256SUMS.txt
