@@ -1,0 +1,7 @@
+PASS 150 {'delivery': 48, 'wash': 48, 'conditioning': 48, 'chip_rinse': 6} 60/120 uL/min, STOP acknowledged, prevented and sent without echo. Check matched.
+PASS 54 isolated missing, late and 26844 replies across rounds 1-6. Six fresh rounds and Check matched.
+PASS 198 blocking faults across rounds 1-6 and all STOP dispositions. No replay, HOME, or next step.
+PASS 6 repeated gaps (2 and 3 drops), 3 persistent gaps held within the review deadline. Check matched.
+PASS ack 100 successive exceptions on P8, 100 discharges, 600 complete fresh rounds. Check matched all 100.
+PASS prevented 100 successive exceptions on P8, 100 discharges, 600 complete fresh rounds. Check matched all 100.
+PASS noecho 100 successive exceptions on P8, 100 discharges, 600 complete fresh rounds. Check matched all 100.

@@ -1,0 +1,16 @@
+Microwell Flow 1.0.0 extracted payload
+Simulated setup and full RTU tail replay on memory-only adapters. No physical equipment.
+test_120ul_save_once_keep_hardware_lock_no_extra_write (test_field080.TailReplay.test_120ul_save_once_keep_hardware_lock_no_extra_write) ... ok
+test_25ul_all_six_receipts_no_stop_no_home (test_field080.TailReplay.test_25ul_all_six_receipts_no_stop_no_home) ... ok
+test_l1_then_p1_manual_recovery_does_not_convert_the_run_to_success (test_field080.TailReplay.test_l1_then_p1_manual_recovery_does_not_convert_the_run_to_success) ... ok
+test_no_end_card_from_old_zero_wrong_valve_or_failed_stop (test_field080.TailReplay.test_no_end_card_from_old_zero_wrong_valve_or_failed_stop) ... ok
+test_prior_l2_does_not_block_final_label_or_service (test_field080.TailReplay.test_prior_l2_does_not_block_final_label_or_service) ... ok
+test_same_tail_before_hold_is_not_final (test_field080.TailReplay.test_same_tail_before_hold_is_not_final) ... ok
+test_same_tail_with_only_one_p1_step (test_field080.TailReplay.test_same_tail_with_only_one_p1_step) ... ok
+test_seal_error_cannot_claim_saved (test_field080.TailReplay.test_seal_error_cannot_claim_saved) ... ok
+test_two_original_traces (test_field080.TailReplay.test_two_original_traces) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 3.997s
+
+OK

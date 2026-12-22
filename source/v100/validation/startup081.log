@@ -1,0 +1,5 @@
+PASS recorded tail and simulated 0/0 restart. 6 rounds, 66 FC03 reads, zero writes. No confirmation.
+PASS disconnect at each of 66 exchanges. Lock kept, no writes, original run unchanged.
+PASS CRC at each of 66 exchanges. Lock kept, no writes, original run unchanged.
+PASS cancel at each of 66 exchanges. Lock kept, no writes, original run unchanged.
+PASS all 198 failure injections. In-memory only.

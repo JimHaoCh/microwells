@@ -1,0 +1,2 @@
+PASS intact receipt, four malformed or duplicate records and 17 inconsistent records. History caused zero device requests.
+PASS denied latch deletion kept machine locked through restart. No additional receipt or device writes.

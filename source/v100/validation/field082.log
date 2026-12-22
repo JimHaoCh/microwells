@@ -1,0 +1,16 @@
+Matched 128 original frames, relative timing, recovery events and fault routing 0.8.0
+Matched 128 original frames, relative timing, recovery events and fault routing 0.8.1
+In-memory tests. Recorded prefixes with explicit hypothetical new replies. No ports opened.
+test_original_silent_tail_cannot_prove_rest (test_field082.Archive082.test_original_silent_tail_cannot_prove_rest) ... ok
+test_p1_outlier_full_tail_then_supervised_p8 (test_field082.Archive082.test_p1_outlier_full_tail_then_supervised_p8) ... ok
+test_rinse_fresh_stop_state_needs_another_match (test_field082.Archive082.test_rinse_fresh_stop_state_needs_another_match) ... ok
+test_rinse_second_silence_does_not_repeat (test_field082.Archive082.test_rinse_second_silence_does_not_repeat) ... ok
+test_rinse_still_moving_requires_two_new_matches (test_field082.Archive082.test_rinse_still_moving_requires_two_new_matches) ... ok
+test_rinse_stop_rejected_is_not_a_prevented_write (test_field082.Archive082.test_rinse_stop_rejected_is_not_a_prevented_write) ... ok
+test_rinse_three_bytes_not_accepted (test_field082.Archive082.test_rinse_three_bytes_not_accepted) ... ok
+test_rinse_unexpected_host_overrun_prevents_short_read (test_field082.Archive082.test_rinse_unexpected_host_overrun_prevents_short_read) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.902s
+
+OK

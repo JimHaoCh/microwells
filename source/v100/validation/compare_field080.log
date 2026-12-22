@@ -1,0 +1,7 @@
+Full simulated request stream comparison, including both recorded 128-frame tails.
+Setup simulated from recipe and endpoint observations. Extra L2 and trailing hold are counterfactuals.
+25 uL priorL2 False trailingHold False 422 requests, 18 writes. Identical port + TX bytes (including CRC). SHA256 f20a99e034751dbfb965c6d1665af8af84bff0381c21969d0e57d8c98f3dbbc6
+120 uL priorL2 False trailingHold False 456 requests, 19 writes. Identical port + TX bytes (including CRC). SHA256 d2dda53c6a24532c2a2c88d0c7539c05f15397ce75f245747ccf94b8b6237233
+120 uL priorL2 True trailingHold False 497 requests, 20 writes. Identical port + TX bytes (including CRC). SHA256 3b7738c00d3125adab7417e1efffa80c6b4a468ae13363a308c574e2e77530a8
+120 uL priorL2 False trailingHold True 456 requests, 19 writes. Identical port + TX bytes (including CRC). SHA256 d2dda53c6a24532c2a2c88d0c7539c05f15397ce75f245747ccf94b8b6237233
+PASS 0.8.5 and 1.0.0. No hardware communication.

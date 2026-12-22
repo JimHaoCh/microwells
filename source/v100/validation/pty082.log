@@ -1,0 +1,4 @@
+Linux pseudo-terminal test on EXE payload using bundled pySerial 3.5
+PASS {'withheld': 10, 'silent': 5, 'isolated_tail_and_one_verified_stop': 10, 'partial': 5}
+Observed inter-frame isolation time (ms) 34.364 to 46.251
+Simulated serial link only. No Windows, USB, or physical device validation.

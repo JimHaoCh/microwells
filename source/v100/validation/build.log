@@ -1,0 +1,34 @@
+Common resource size 656615 bytes of 716564
+Verified Windows package (static). CPython 3.14, Tk 9, pySerial 3.5. 122 common entries, ARM64, x64, x86. SHA-256 cebfa3a8230270e52df3508d291884f4565711177b3602fb4f0168054ec10a2f
+v100/Microwell_Flow_v1.0.0.exe
+Microwell_Flow_v0.8.5 version 0.8.5 IL method count 9
+common.zip 3296 658640 122 members
+arm64.zip 719864 15498095 56 members
+x64.zip 15560952 31329281 56 members
+x86.zip 31336096 45322327 55 members
+Microwell_Flow_v1.0.0 version 1.0.0 IL method count 9
+common.zip 3296 659915 122 members
+arm64.zip 719864 15498095 56 members
+x64.zip 15560952 31329280 56 members
+x86.zip 31336096 45322326 55 members
+Validated 8 required files for all three runtime architectures
+Added or changed application files: payload/app/boundary084.py, payload/app/comm083.py, payload/app/desktop/__init__.py, payload/app/desktop/history.py, payload/app/desktop/history071.py, payload/app/desktop/monitor.py, payload/app/desktop/p0_review062.py, payload/app/desktop/plan070.py, payload/app/desktop/progress070.py, payload/app/desktop/resume060.py, payload/app/desktop/startup081.py, payload/app/executor.py, payload/app/observe068.py, payload/app/p1waste085.py, payload/app/p8home079.py
+Independent PE/CLR checks passed. Launcher IL and vendor files unchanged. Runtime contents match except for release version.
+Verified Windows package (static). CPython 3.14, Tk 9, pySerial 3.5. 122 common entries, ARM64, x64, x86. SHA-256 cebfa3a8230270e52df3508d291884f4565711177b3602fb4f0168054ec10a2f
+Common resource size 656615 bytes of 716564
+Verified Windows package (static). CPython 3.14, Tk 9, pySerial 3.5. 122 common entries, ARM64, x64, x86. SHA-256 cebfa3a8230270e52df3508d291884f4565711177b3602fb4f0168054ec10a2f
+<temporary>/rebuilt.exe
+Byte-identical rebuild passed
+Tamper rejected 400 1 ValueError
+Tamper rejected 4198 1 BadZipFile
+Tamper rejected 2020051 1 BadZipFile
+Tamper rejected 45329112 1 ValueError
+Tamper rejected 45407544 1 ValueError
+Tamper rejected 45330548 -1 ValueError
+Tamper rejected 45330548 1 ValueError
+Tamper rejected 719864 -1 BadZipFile
+Tamper rejected 719864 1 ValueError
+Tamper rejected 45334780 -1 ValueError
+Tamper rejected 45334780 1 ValueError
+PASS. ARM64 manifest offset, resource length and MVID each independently checked at +/-1.
+PASS. Extracted verified Windows Python package to qa100/unpacked/v100

@@ -1,0 +1,56 @@
+P1 cases in this matrix lack two consecutive moving 0/0 pairs. Extended P1 cases use delivery714.py.
+1.0.0 virtual motion and serial I/O in temporary workspaces. No hardware.
+400 inputs = 2 ports x 2 rates x 5 prior positions x 2 prior motion bits x 2 hit motion bits x 5 patterns.
+single = one anomaly, at-stop = clear directly after STOP, late = clear after one more bad post-STOP pair,
+persist = continuous 26844/0, flap = clear and relapse. 8 extra normal controls.
+P8 automatic permission ON 400 fault-injection scenarios
+P8 prior=0/0 runs 40 completed 40 locked 0 STOPs 36 optical returns 8
+P8 prior=1/0 runs 40 completed 40 locked 0 STOPs 38 optical returns 8
+P8 prior=2/0 runs 40 completed 40 locked 0 STOPs 40 optical returns 8
+P8 prior=3/0 runs 40 completed 16 locked 24 STOPs 40 optical returns 0
+P8 prior=9/0 runs 40 completed 16 locked 24 STOPs 40 optical returns 0
+P1 prior=0/0 runs 40 completed 12 locked 28 STOPs 36 optical returns 0
+P1 prior=1/0 runs 40 completed 14 locked 26 STOPs 38 optical returns 0
+P1 prior=2/0 runs 40 completed 16 locked 24 STOPs 40 optical returns 0
+P1 prior=3/0 runs 40 completed 16 locked 24 STOPs 40 optical returns 0
+P1 prior=9/0 runs 40 completed 16 locked 24 STOPs 40 optical returns 0
+P8 automatic permission OFF 400 fault-injection scenarios
+P8 prior=0/0 runs 40 completed 12 locked 28 STOPs 36 optical returns 0
+P8 prior=1/0 runs 40 completed 14 locked 26 STOPs 38 optical returns 0
+P8 prior=2/0 runs 40 completed 16 locked 24 STOPs 40 optical returns 0
+P8 prior=3/0 runs 40 completed 16 locked 24 STOPs 40 optical returns 0
+P8 prior=9/0 runs 40 completed 16 locked 24 STOPs 40 optical returns 0
+P1 prior=0/0 runs 40 completed 12 locked 28 STOPs 36 optical returns 0
+P1 prior=1/0 runs 40 completed 14 locked 26 STOPs 38 optical returns 0
+P1 prior=2/0 runs 40 completed 16 locked 24 STOPs 40 optical returns 0
+P1 prior=3/0 runs 40 completed 16 locked 24 STOPs 40 optical returns 0
+P1 prior=9/0 runs 40 completed 16 locked 24 STOPs 40 optical returns 0
+Result digest a12abcfa73bdb19c5ee35a8f96b9ecf375299560f255e34aa51eb3f0ee7e06ce
+PASS 400 opt-out runs identical status, ordered TX/RX, ports and waits, 133730 exchanges.
+PASS 200 P1 opt-in runs identical status, ordered TX/RX, ports and waits, 60816 exchanges.
+PASS 120 P8 eligible opt-in runs identical status, ordered TX/RX, ports and waits, 73426 exchanges.
+PASS 80 P8 outside window opt-in runs identical status, ordered TX/RX, ports and waits, 27760 exchanges.
+PASS 8 normal runs identical status, ordered TX/RX, ports and waits, 3632 exchanges.
+P8 relapse verified again by prior position: {0: 8, 1: 8, 2: 8}
+Original 16 cases: STOP, 0/0, 26844/0, recovery. V0.8.5 and V1.0.0 both complete without HOME.
+PASS 01 P8 prior=1/0 rate=60 uL/min prior-motion=0 anomaly-motion=0 STOP=1 HOME=0 fresh-rounds=6 completed
+PASS 02 P8 prior=1/0 rate=60 uL/min prior-motion=0 anomaly-motion=1 STOP=1 HOME=0 fresh-rounds=6 completed
+PASS 03 P8 prior=1/0 rate=60 uL/min prior-motion=1 anomaly-motion=0 STOP=1 HOME=0 fresh-rounds=6 completed
+PASS 04 P8 prior=1/0 rate=60 uL/min prior-motion=1 anomaly-motion=1 STOP=1 HOME=0 fresh-rounds=6 completed
+PASS 05 P8 prior=1/0 rate=120 uL/min prior-motion=0 anomaly-motion=0 STOP=1 HOME=0 fresh-rounds=6 completed
+PASS 06 P8 prior=1/0 rate=120 uL/min prior-motion=0 anomaly-motion=1 STOP=1 HOME=0 fresh-rounds=6 completed
+PASS 07 P8 prior=1/0 rate=120 uL/min prior-motion=1 anomaly-motion=0 STOP=1 HOME=0 fresh-rounds=6 completed
+PASS 08 P8 prior=1/0 rate=120 uL/min prior-motion=1 anomaly-motion=1 STOP=1 HOME=0 fresh-rounds=6 completed
+PASS 09 P8 prior=2/0 rate=60 uL/min prior-motion=0 anomaly-motion=0 STOP=1 HOME=0 fresh-rounds=6 completed
+PASS 10 P8 prior=2/0 rate=60 uL/min prior-motion=0 anomaly-motion=1 STOP=1 HOME=0 fresh-rounds=6 completed
+PASS 11 P8 prior=2/0 rate=60 uL/min prior-motion=1 anomaly-motion=0 STOP=1 HOME=0 fresh-rounds=6 completed
+PASS 12 P8 prior=2/0 rate=60 uL/min prior-motion=1 anomaly-motion=1 STOP=1 HOME=0 fresh-rounds=6 completed
+PASS 13 P8 prior=2/0 rate=120 uL/min prior-motion=0 anomaly-motion=0 STOP=1 HOME=0 fresh-rounds=6 completed
+PASS 14 P8 prior=2/0 rate=120 uL/min prior-motion=0 anomaly-motion=1 STOP=1 HOME=0 fresh-rounds=6 completed
+PASS 15 P8 prior=2/0 rate=120 uL/min prior-motion=1 anomaly-motion=0 STOP=1 HOME=0 fresh-rounds=6 completed
+PASS 16 P8 prior=2/0 rate=120 uL/min prior-motion=1 anomaly-motion=1 STOP=1 HOME=0 fresh-rounds=6 completed
+PASS all 24 eligible relapses incl. 16 above, six fresh complete rounds before publication and continuation.
+PASS all 808 outcomes and write counts identical to V0.8.5.
+PASS 808 identical ordered TX/RX sequences, ports and waits.
+PASS all 24 persistent eligible P8 cases waited at least five seconds from the stopped outlier before their single HOME in both versions.
+PASS single-claim checks, receipt/lock checks and exact full write order in all 808 runs.

@@ -1,0 +1,9 @@
+Field V0.8.1 paired motion timeout allocation (ms) 7.566
+V1.0.0 memory UART. Recorded near-zero prefix, silent identity waits until its new deadline.
+Times below are model results with original relative response timing. USB/Windows jitter may differ.
+fresh ms ID 127.673 motion 84.241 withheld False state completed STOP echo None
+moving ms ID 127.673 motion 84.241 withheld False state completed STOP echo None
+tail ms ID 127.673 motion 84.241 withheld False state fault STOP echo True
+silent ms ID 127.673 motion 84.241 withheld False state fault STOP echo True
+overrun ms ID 127.673 motion 11.914 withheld True state fault STOP echo True
+reject_stop ms ID 127.673 motion 84.241 withheld False state fault STOP echo False

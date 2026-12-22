@@ -1,0 +1,24 @@
+PASS V0.8.3 original 7428-7555, 128 exchanges, TX/RX CRC and all values matched.
+PASS P1 STOP ACK, two standstill samples, 16 full probes at 26844/0, no alarms.
+PASS Later manual P8 return, two zero samples, no rinse or automatic resume. Delivery unknown.
+Estimate using measured row widths, 6 rows + 5 x 60 ms: 1533.784 to 1540.559 ms.
+Estimate using measured row widths, 5 rows + 5 x 60 ms: 1327.148 to 1336.884 ms.
+V1.0.0 virtual-time simulations. New replies are hypothetical. No hardware or real serial I/O.
+PASS simulated home authorized False P8 0 HOME 0 rinse 0
+PASS simulated zero authorized True P8 1 HOME 0 rinse 1
+PASS simulated late_zero authorized True P8 1 HOME 0 rinse 1
+PASS simulated home authorized True P8 1 HOME 1 rinse 1
+PASS simulated sixth authorized True P8 1 HOME 1 rinse 1
+PASS simulated stop_lost authorized True P8 0 HOME 0 rinse 0
+PASS simulated switch_lost authorized True P8 1 HOME 0 rinse 0
+PASS simulated switch_wrong authorized True P8 1 HOME 0 rinse 0
+PASS simulated switch_held authorized True P8 1 HOME 0 rinse 0
+PASS simulated switch_alarm authorized True P8 1 HOME 0 rinse 0
+PASS simulated switch_motion authorized True P8 1 HOME 0 rinse 0
+PASS simulated cancel_switch authorized True P8 1 HOME 0 rinse 0
+PASS simulated home_lost authorized True P8 1 HOME 1 rinse 0
+PASS simulated post_bad authorized True P8 1 HOME 1 rinse 0
+PASS simulated post_alarm authorized True P8 1 HOME 1 rinse 0
+PASS simulated cancel_home authorized True P8 1 HOME 1 rinse 0
+PASS simulated lost_after authorized True P8 1 HOME 1 rinse 0
+PASS 17 synthetic cases, 4 resumed, 13 held or cancelled. No duplicate actuation.

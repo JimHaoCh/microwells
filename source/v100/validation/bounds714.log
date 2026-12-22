@@ -1,0 +1,7 @@
+PASS insufficient 0.5 ms before next query {'fault': 4}
+PASS all groups under 750 ms {'completed': 4}
+PASS late first verification {'fault': 4}
+PASS late retry group one {'fault': 4}
+PASS late retry group two {'fault': 4}
+Simulated replies: first zero 4999 ms, recurrence 6498 ms, final zero 7997 ms.
+Four successful cases, twelve injected deadline failures and four pre-send refusals. One STOP, no further write. No hardware.

@@ -1,0 +1,17 @@
+PASS P1 delivery 60 uL/min, six rounds, zero writes.
+PASS P1 delivery 120 uL/min, six rounds, zero writes.
+PASS P2 delivery 60 uL/min, six rounds, zero writes.
+PASS P2 delivery 120 uL/min, six rounds, zero writes.
+PASS P3 delivery 60 uL/min, six rounds, zero writes.
+PASS P3 delivery 120 uL/min, six rounds, zero writes.
+PASS P4 delivery 60 uL/min, six rounds, zero writes.
+PASS P4 delivery 120 uL/min, six rounds, zero writes.
+PASS P5 delivery 60 uL/min, six rounds, zero writes.
+PASS P5 delivery 120 uL/min, six rounds, zero writes.
+PASS P6 delivery 60 uL/min, six rounds, zero writes.
+PASS P6 delivery 120 uL/min, six rounds, zero writes.
+PASS P7 delivery 60 uL/min, six rounds, zero writes.
+PASS P7 delivery 120 uL/min, six rounds, zero writes.
+PASS P8 wash 60 uL/min, six rounds, zero writes.
+PASS P8 wash 120 uL/min, six rounds, zero writes.
+PASS 16 simulated cold starts under validated test port roles. No hardware.

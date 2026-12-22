@@ -1,0 +1,6 @@
+PASS Check matched all 100 endpoint receipts (0,1,2 repeated) including 600 independent zero checks.
+In-memory fault injection with virtual time. Not a physical endurance or thermal test.
+PASS 100 successive P8 waste strokes with five seconds of alternating zeros and outliers, plus a relapse on check six after HOME. First-hit motion alternates 1/0.
+PASS exactly one STOP and one acknowledged optical return per P8 incident. All 100 audit sets matched.
+PASS one P1 infusion with repeated outliers, six new checks and no HOME, extra doses or valve writes. No pending markers.
+Total RTU exchanges 51248 writes 807 final state completed

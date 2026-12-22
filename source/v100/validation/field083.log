@@ -1,0 +1,15 @@
+V0.8.2 original matched, 128 frames and observed timing. COM5 request withheld at 29.432 ms. STOP ACK.
+The missing valve reply and any subsequent run are simulated. No port opened.
+test_no_reply_opted_in (test_field083.Field083.test_no_reply_opted_in) ... ok
+test_previous_deadline (test_field083.Field083.test_previous_deadline) ... ok
+test_still_no_reply_no_permission (test_field083.Field083.test_still_no_reply_no_permission) ... ok
+test_terminal_evidence (test_field083.Field083.test_terminal_evidence) ... ok
+test_timely_new_valve_reply (test_field083.Field083.test_timely_new_valve_reply) ... ok
+test_timely_with_opt_in_no_stop (test_field083.Field083.test_timely_with_opt_in_no_stop) ... ok
+test_valve_original_deadline_still_enforced (test_field083.Field083.test_valve_original_deadline_still_enforced) ... ok
+test_wrong_port_blocks (test_field083.Field083.test_wrong_port_blocks) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.519s
+
+OK

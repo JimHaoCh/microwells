@@ -1,0 +1,46 @@
+Offline serial simulation V1.0.0. No devices or real-time measurements.
+Full Runner validation and RTU exchanges. P1-P8 as chip (delivery), waste (wash/conditioning); P1 only for chip rinse.
+Times measured from first stopped mismatch to first complete stationary zero reply. Six entirely new pairs required.
+PASS P1 runs 191 completed 78 fault 108 cancelled 5 HOME writes 0
+PASS P2 runs 117 completed 48 fault 66 cancelled 3 HOME writes 0
+PASS P3 runs 117 completed 48 fault 66 cancelled 3 HOME writes 0
+PASS P4 runs 152 completed 62 fault 86 cancelled 4 HOME writes 0
+PASS P5 runs 117 completed 48 fault 66 cancelled 3 HOME writes 0
+PASS P6 runs 117 completed 48 fault 66 cancelled 3 HOME writes 0
+PASS P7 runs 117 completed 48 fault 66 cancelled 3 HOME writes 0
+PASS P8 runs 346 completed 146 fault 190 cancelled 10 HOME writes 135
+PASS no opt-in 4000 runs 50 completed 50 fault 0 cancelled 0 HOME writes 0
+PASS no opt-in 4999 runs 50 completed 50 fault 0 cancelled 0 HOME writes 0
+PASS no opt-in 5000 runs 50 completed 0 fault 50 cancelled 0 HOME writes 0
+PASS no opt-in 5001 runs 50 completed 0 fault 50 cancelled 0 HOME writes 0
+PASS no opt-in flap runs 50 completed 50 fault 0 cancelled 0 HOME writes 0
+PASS no opt-in late-flap runs 50 completed 50 fault 0 cancelled 0 HOME writes 0
+PASS no opt-in pass-six runs 50 completed 50 fault 0 cancelled 0 HOME writes 0
+PASS no opt-in fail-six runs 50 completed 0 fault 50 cancelled 0 HOME writes 0
+PASS no opt-in probe-timeout runs 50 completed 0 fault 50 cancelled 0 HOME writes 0
+pass-six and fail-six finish 6th check at +1499 and +1501 ms; flap before original deadline; late-flap after original deadline.
+PASS opt-in ordinary destinations runs 507 completed 120 fault 362 cancelled 25 HOME writes 0
+PASS opt-in P8 before HOME runs 97 completed 46 fault 48 cancelled 3 HOME writes 0
+PASS opt-in P8 after HOME runs 135 completed 46 fault 84 cancelled 5 HOME writes 135
+PASS incl. initial HOME zero then relapse runs 16 completed 8 fault 8 cancelled 0 HOME writes 16
+PASS final-row negative controls runs 319 completed 0 fault 290 cancelled 29 HOME writes 44
+PASS V0.7.13 cases runs 1041 completed 398 fault 614 cancelled 29 HOME writes 96
+PASS 4.000 s zero, 5.150 s relapse runs 58 completed 58 fault 0 cancelled 0 HOME writes 4
+PASS retry each of rounds 1 to 6 runs 30 completed 30 fault 0 cancelled 0 HOME writes 6
+PASS retry final-row faults runs 55 completed 0 fault 50 cancelled 5 HOME writes 11
+PASS invalid relapse runs 30 completed 0 fault 30 cancelled 0 HOME writes 6
+Retry boundaries 4419, 4420, 4421 ms: full new probe and six rows before cutoff, direct six at/after cutoff since V0.7.14.
+PASS retry 4419 runs 5 completed 5 fault 0 cancelled 0 HOME writes 1
+PASS retry 4420 runs 5 completed 5 fault 0 cancelled 0 HOME writes 1
+PASS retry 4421 runs 5 completed 5 fault 0 cancelled 0 HOME writes 1
+PASS retry 4999 runs 5 completed 5 fault 0 cancelled 0 HOME writes 1
+PASS retry 5000 runs 5 completed 5 fault 0 cancelled 0 HOME writes 1
+PASS retry 5001 runs 5 completed 5 fault 0 cancelled 0 HOME writes 1
+PASS retry pass-six runs 5 completed 5 fault 0 cancelled 0 HOME writes 1
+PASS retry fail-six runs 5 completed 0 fault 5 cancelled 0 HOME writes 1
+PASS retry relapse1 runs 5 completed 0 fault 5 cancelled 0 HOME writes 1
+PASS retry relapse6 runs 5 completed 0 fault 5 cancelled 0 HOME writes 1
+PASS retry initial-limit runs 5 completed 5 fault 0 cancelled 0 HOME writes 1
+PASS retry initial-over runs 5 completed 0 fault 5 cancelled 0 HOME writes 1
+PASS ALL runs 1274 completed 526 fault 714 cancelled 34 HOME writes 135
+Result digest 22282a3a1efd10007bf01fd66bc3c04648c949fba2d98cf0246cbf89fb1dcfdf

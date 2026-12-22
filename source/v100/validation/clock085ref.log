@@ -1,0 +1,20 @@
+Testing V0.8.5 with in-memory equipment and virtual time.
+PASS ack sixth round lost at 4328.8 ms, first new response group 4594.6 ms completed sixth group ms 5923.6
+PASS prevented sixth round lost at 4192.8 ms, first new response group 4458.6 ms completed sixth group ms 5787.6
+PASS noecho sixth round lost at 4192.8 ms, first new response group 4458.6 ms completed sixth group ms 5787.6
+PASS original motion budget with only 40 ms remaining, all STOP dispositions.
+PASS admission deadline expired fault
+PASS first at 4999 ms completed
+PASS first after 5000 ms fault
+PASS remaining five 1499 ms completed
+PASS remaining five 1501 ms fault
+PASS no extra retry after 5 s fault
+PASS wrong port after 5 s fault
+PASS alarm after 5 s fault
+PASS motion after 5 s fault
+PASS cancel after 5 s stopped
+PASS stale state at commit fault
+PASS commit after 6500 ms fault
+PASS all 11 six-group timing windows 1533.784 to 1540.559 ms with synthetic replies.
+The original log did not recover spontaneously. It was not a late timeout.
+PASS independent Check receipt validation matched every simulated result.

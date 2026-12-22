@@ -1,0 +1,4 @@
+Memory-only guided P1 fault, manual P8 routing, successful HOME and immediate on-site review.
+0.8.5 requests after HOME until user confirmation 14 after confirmation 75 total 89
+1.0.0 requests after HOME until user confirmation 14 after confirmation 75 total 89
+PASS. One HOME, no further device writes. Request counts are scenario-specific, not real timing data.

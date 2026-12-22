@@ -1,0 +1,10 @@
+In-memory V0.8.5 and V1.0.0: case, original requests, new requests, writes, STOPs, runner waits, digest
+P8 normal x3 282 282 18 0 29 6e6b0ceb0dc2d41fc0a339d60e3169fe442722b44597067fbe3ce14d9699cf0b
+P1 infusion 110 110 6 0 11 61dba2b223efc1aad302ba7718288f5549b16b4e3fe0692dc0de2c364fdc994e
+P1 chip rinse 196 196 12 0 20 13bf39df3830571aafcce4204bc81e10bc9372e403752eff5744d6f7db50a186
+P8 then P1 282 282 18 0 29 8e9c04e68dbbd2cc288e40a1df3cfd7ae6ebe6a3d1f7a5e01a3da2743809e055
+P8 isolated L1 135 135 6 0 16 dc56045c1f9e9600ad6a5a0048edeae2da8a7800df95eb66ca205ede8616eff1
+P8 isolated L2 156 156 7 1 16 6a73c72cd94625d39fb8f820537875cd6b87675819627c73a60f0681581a182f
+P1 isolated L2 156 156 7 1 16 94325a2f951edddf859ab6eee4d78bfdcefcf1c93c8f9f6771fc46d4b545f171
+P1 earlier outlier 153 153 7 1 15 76b9fa6b221eb1e4bf497694575730cbdd811309aaed141ac925a1e3c74d704c
+PASS: same ordered RTU request bytes and programmed Runner waits in all eight simulations. No physical timing measurements.

@@ -1,0 +1,3 @@
+PASS V0.8.0 interrupted at P1, stopped 26844. Existing P8 guidance. Later operator-confirmed P8 home and equipment release.
+PASS V0.8.1 interrupted at P1, STOP prevented. New read-only route. Later operator-confirmed P1 release without home.
+PASS same review entry, distinct routes, unverified delivery retained. No I/O to devices.
