@@ -2,6 +2,10 @@
 
 Microwell Flow 是 Windows 桌面控制程式，可編輯柱塞幫浦與八通閥的抽排、沖洗和等待流程。介面支援繁體中文與英文。隨附的 Microwell Check 可離線檢視通訊紀錄，不會開啟串列埠。
 
+**[下載 Windows 完整套件（88.2 MiB）](https://github.com/JimHaoCh/microwells/releases/download/v1.0.0/Microwell_Flow_v1.0.0_Windows.zip)**　·　[版本說明與個別執行檔](https://github.com/JimHaoCh/microwells/releases/tag/v1.0.0)　·　[SHA-256 校驗值](SHA256SUMS.txt)
+
+GitHub 的「Code → Download ZIP」提供原始碼。Windows 使用者請選上方完整套件，內含 Flow 和 Check 兩支執行檔。
+
 ## 快速開始
 
 1. 下載 Windows 發行套件 `Microwell_Flow_v1.0.0_Windows.zip`，解壓縮後閱讀「開始使用.txt」。兩支 EXE 均未數位簽署，Windows 執行環境已隨附。
